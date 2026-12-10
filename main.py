@@ -41,6 +41,8 @@ def validate(text):
         raise ValueError("entry must be exactly one sentence")
     if not text.isascii():
         raise ValueError("entry must be ASCII")
+    if "\n" in text:
+        raise ValueError("entry must be a single line")
 
 
 def main():
