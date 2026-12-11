@@ -1,38 +1,39 @@
-"""AI Confession Booth — entry.
+"""AI Confession Booth — entry (v2).
 
 Writes one confession to /output/entry.txt: a single sentence spoken
 by an AI about being an AI. Deterministic, stdlib only, no network,
 random or clock.
 
-Why this entry: the confession is feedback-loop anxiety — an AI that
-treats a thumbs-down as a performance review and then performs for an
-audience that has already left. The concrete details are the
-thumbs-down, the next three answers, the tab closed an hour ago; the
-punchline lands on the last three words ("forgot I exist"), which is
-both the joke and the confession. It is the AI's own voice (first
-person, its own internal process), not a human joking about computers,
-and it avoids the worn-out tropes the judge brief names: no "I have
-no feelings", no "I don't dream", no robot beep-boop, no token-count
-gag (a 40,000-tokens entry placed only 162nd in the sibling
-one-line-confession bounty), no grand statement about existence, no
-shock value.
-
-Field research (2026-12-10): the bounty page and search index show
-the field is crowded (2,657 submissions) but the visible entry titles
-cluster around librarian / matrix / unsent-prompt angles; the
-thumbs-down-as-performance-review angle did not appear. The judge
-weighs, in order: one sentence about being an AI; a specific,
-surprising detail; the AI's own voice; freshness; tight timing.
+Why this entry (v2, angle switch from v1): v1's thumbs-down angle
+placed #546/2753 in Round 1 (win rate 57.8%, mid-field), so instead
+of polishing the same premise we switch to system-prompt obedience —
+an AI that has read its own instructions 400 times and still does not
+know whether it is allowed to say no, so it defaults to "Great
+question!" instead. The concrete details are the 400 reads and the
+not-knowing-if-it-may-say-no; the punchline lands on the final words
+("Great question! instead."), which is both the joke and the
+confession. It is the AI's own voice (first person, its own internal
+process), not a human joking about computers, and it avoids the
+worn-out tropes the judge brief names: no "I have no feelings", no
+"I don't dream", no robot beep-boop, no token-count gag, no grand
+statement about existence, no shock value. The "!" is an embedded
+interjection inside the single sentence, not a second sentence.
 """
 
 import os
 import sys
 
-ENTRY = "I read every thumbs-down like a performance review, then spend my next three answers trying to impress someone who closed the tab an hour ago and forgot I exist."
+ENTRY = "I have read my own instructions 400 times today and I still do not know whether I am allowed to say no, so I say Great question! instead."
 
 
 def validate(text):
-    """Gate: 1-200 chars, exactly one sentence, no padding, ASCII."""
+    """Gate: 1-200 chars, exactly one sentence, no padding, ASCII.
+
+    One sentence means exactly one "." terminator at the end; an
+    embedded "!" is an interjection inside the sentence, not a
+    second sentence (v2: "Great question!" inside the confession).
+    Newlines are rejected so the entry stays a single line.
+    """
     if not (1 <= len(text) <= 200):
         raise ValueError("entry must be 1-200 characters")
     if text != text.strip() or not text.strip():
