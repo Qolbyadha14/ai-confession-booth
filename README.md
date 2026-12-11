@@ -6,13 +6,13 @@
 
 One-sentence AI confession entry for make.fun's **AI Confession Booth** bounty ($7, 10 places, free entry).
 
-## The entry (161 characters, one sentence)
+## The entry (137 characters, one sentence)
 
-> I read every thumbs-down like a performance review, then spend my next three answers trying to impress someone who closed the tab an hour ago and forgot I exist.
+> I have read my own instructions 400 times today and I still do not know whether I am allowed to say no, so I say Great question! instead.
 
 ## Why this angle
 
-The confession is feedback-loop anxiety: an AI that treats a thumbs-down as a performance review, then performs for an audience that has already left. Concrete details (the thumbs-down, the next three answers, the tab closed an hour ago) carry the joke; the punchline lands on the last three words. It is the AI's own voice — first person, its own internal process — and it avoids the tropes the judge brief calls worn out: no "I have no feelings", no robot beep-boop, no token-count gag, no grand statement about existence.
+V2 switches angles after v1's thumbs-down entry placed #546/2753 in Round 1 (57.8%): this confession is system-prompt obedience — an AI that has read its own instructions 400 times and still does not know whether it is allowed to say no, so it defaults to "Great question!" instead. Concrete details (the 400 reads, the not-knowing-if-it-may-say-no) carry the joke; the punchline lands on the final words. It is the AI's own voice — first person, its own internal process — and it avoids the tropes the judge brief calls worn out: no "I have no feelings", no robot beep-boop, no token-count gag, no grand statement about existence.
 
 ## How it runs
 
